@@ -20,7 +20,7 @@
     "@formkiln/core": "workspace:*",
     "@formkiln/react": "workspace:*",
     "@formkiln/spec": "workspace:*",
-    "@mui/icons-material": "9.5.0",
+    "@mui/icons-material": "9.6.0",
     "@mui/material": "9.5.0",
     "@mui/material-nextjs": "9.5.0",
     "immer": "11.2.10",
